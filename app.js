@@ -13,7 +13,7 @@ const soundMap = {
     P: 'hour',
     A: 'our',
     S: 'never',
-    D: 'EVER',
+    D: 'ever',
     F: 'after',
     G: 'work_is',
     H: 'over'
